@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClassSpace — Cek Real-time, Pinjam Tanpa Antre | Edukasi & Demo Solusi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            brandBlue: '#3B5BDB',
+            brandNavy: '#1E2A4A',
+            brandAmber: '#FFC94D',
+            statusFree: '#22C55E',
+            statusUsed: '#EF4444',
+            surfaceBg: '#F5F7FB',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surfaceBg text-brandNavy font-body antialiased selection:bg-brandAmber selection:text-brandNavy">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-brandBlue/95 backdrop-blur text-white border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-white flex items-center justify-center shadow-sm">
+          <svg class="w-5 h-5 text-brandBlue" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="18" rx="3" />
+            <path d="M16 2v4M8 2v4M3 10h18M9 16l2 2 4-4" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div>
+          <span class="font-heading font-extrabold text-lg tracking-tight">Class<span class="text-brandAmber">Space</span></span>
+          <span class="hidden sm:inline-block ml-2 text-[11px] bg-white/15 px-2 py-0.5 rounded-full">SLD • TI 3C</span>
+        </div>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-blue-100">
+        <a href="#masalah" class="hover:text-white transition">Masalah & Solusi</a>
+        <a href="#kompetitor" class="hover:text-white transition">Peta Kompetitor</a>
+        <a href="#demo" class="hover:text-white transition">Demo Interaktif</a>
+        <a href="#arsitektur" class="hover:text-white transition">Arsitektur</a>
+      </nav>
+      <a href="#demo" class="px-4 py-2 rounded-xl bg-brandAmber text-brandNavy font-heading font-bold text-xs sm:text-sm hover:brightness-95 transition shadow">
+        Coba Demo Gratis
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="bg-gradient-to-br from-brandBlue via-brandBlue to-brandNavy text-white pt-10 pb-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 bg-white/15 px-3.5 py-1.5 rounded-full text-xs font-medium">
+          <span>🏫</span>
+          <span>Mahasiswa, Komting, Ormawa &amp; Admin BAAK</span>
+        </div>
+        <h1 class="font-heading font-extrabold text-3xl sm:text-5xl leading-tight">
+          Cek ruang kosong &amp; pinjam ruangan kampus — <span class="text-brandAmber">tanpa antre BAAK.</span>
+        </h1>
+        <p class="text-blue-100 text-sm sm:text-base max-w-2xl leading-relaxed">
+          <strong>ClassSpace</strong> menyatukan informasi ketersediaan ruang kampus secara <em>real-time</em>, mencegah bentrok jadwal kelas pengganti maupun kegiatan Ormawa, dan mempercepat persetujuan izin secara digital.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-1">
+          <a href="#demo" class="px-5 py-3 rounded-xl bg-brandAmber text-brandNavy font-heading font-bold text-sm hover:brightness-95 transition shadow-md">
+            Coba Demo Gratis →
+          </a>
+          <a href="#masalah" class="px-5 py-3 rounded-xl bg-white/10 border border-white/25 text-white font-heading font-semibold text-sm hover:bg-white/20 transition">
+            Pelajari Edukasi Masalah
+          </a>
+        </div>
+        <div class="grid grid-cols-3 gap-3 pt-3 max-w-lg text-left">
+          <div class="bg-white/10 rounded-2xl p-3 border border-white/10">
+            <div class="font-heading font-extrabold text-lg text-brandAmber">±1,5 Menit</div>
+            <div class="text-[11px] text-blue-100">Estimasi alur cek &amp; ajukan</div>
+          </div>
+          <div class="bg-white/10 rounded-2xl p-3 border border-white/10">
+            <div class="font-heading font-extrabold text-lg text-brandAmber">1-Klik</div>
+            <div class="text-[11px] text-blue-100">E-Approval verifikasi BAAK</div>
+          </div>
+          <div class="bg-white/10 rounded-2xl p-3 border border-white/10">
+            <div class="font-heading font-extrabold text-lg text-brandAmber">100% Gratis</div>
+            <div class="text-[11px] text-blue-100">Untuk seluruh mahasiswa</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini Live Catalog Preview -->
+      <div class="lg:col-span-5">
+        <div class="bg-white text-brandNavy rounded-3xl p-5 shadow-2xl border border-slate-100">
+          <div class="flex items-center justify-between mb-3">
+            <div>
+              <div class="text-xs text-slate-500 font-medium">Halo, Komting TI 3C 👋</div>
+              <h2 class="font-heading font-bold text-lg">Cari ruang kosong</h2>
+            </div>
+            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-blue-50 text-brandBlue">Real-time</span>
+          </div>
+          <input id="quickSearch" oninput="renderQuickRooms()" type="text" placeholder="Cari gedung atau ruangan..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs mb-3 focus:outline-none focus:border-brandBlue" />
+          <div class="flex gap-2 mb-3 text-xs font-semibold">
+            <button onclick="setQuickFilter('Semua')" id="qbtn-Semua" class="qfilter px-3 py-1 rounded-full bg-brandNavy text-white">Hari ini</button>
+            <button onclick="setQuickFilter('Gedung TI')" id="qbtn-Gedung TI" class="qfilter px-3 py-1 rounded-full bg-slate-100 text-slate-600">Gedung TI</button>
+            <button onclick="setQuickFilter('Aula')" id="qbtn-Aula" class="qfilter px-3 py-1 rounded-full bg-slate-100 text-slate-600">Aula</button>
+          </div>
+          <div id="quickRoomList" class="space-y-2.5 max-h-64 overflow-y-auto pr-1"></div>
+          <a href="#demo" class="mt-4 block w-full text-center py-3 rounded-xl bg-brandAmber text-brandNavy font-heading font-bold text-xs hover:brightness-95 transition">
+            Buka Simulasi Lengkap Peminjaman
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Edukasi Masalah & Solusi (P7 - P8) -->
+  <section id="masalah" class="py-14 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <span class="text-xs font-bold uppercase tracking-wider text-brandBlue bg-blue-100 px-3 py-1 rounded-full">Edukasi Validasi Masalah (P1–P4)</span>
+      <h2 class="font-heading font-extrabold text-2xl sm:text-3xl mt-3">Mengapa Peminjaman Ruangan Manual Sering Bermasalah?</h2>
+      <p class="text-sm text-slate-600 mt-2">Berdasarkan observasi dan wawancara 10 responden kampus (Mahasiswa aktif, Komting, dan Pengurus Ormawa/UKM).</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-5">
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-red-100 text-statusUsed font-heading font-extrabold flex items-center justify-center mb-4">1</div>
+        <h3 class="font-heading font-bold text-base mb-1.5">Antre &amp; Bolak-Balik BAAK</h3>
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Mengecek ruang kosong dan mengajukan surat fisik memakan waktu lama; jika petugas berhalangan atau ruangan ternyata sudah dipakai, waktu terbuang percuma.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 font-heading font-extrabold flex items-center justify-center mb-4">2</div>
+        <h3 class="font-heading font-bold text-base mb-1.5">Bentrok Jadwal Mendadak</h3>
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Informasi ketersediaan yang tersebar di grup chat atau catatan manual membuat jadwal kelas pengganti, diskusi tugas, dan rapat Ormawa sering bentrok.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+        <div class="w-10 h-10 rounded-xl bg-blue-100 text-brandBlue font-heading font-extrabold flex items-center justify-center mb-4">3</div>
+        <h3 class="font-heading font-bold text-base mb-1.5">Izin Lambat &amp; Rekap Manual</h3>
+        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Persetujuan izin dapat molor 2–3 hari, perubahan jadwal jarang terkabarkan merata, dan rekapitulasi bulanan masih disusun manual dari arsip.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Peta Kompetitor Interaktif (P7) -->
+  <section id="kompetitor" class="py-12 bg-white border-y border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-brandBlue bg-blue-100 px-3 py-1 rounded-full">Analisis Pasar &amp; Kompetitor (P7)</span>
+          <h2 class="font-heading font-extrabold text-2xl sm:text-3xl mt-2">Peta Kompetitor ClassSpace</h2>
+          <p class="text-xs sm:text-sm text-slate-600 mt-1">Klik salah satu titik atau baris alternatif di bawah untuk melihat perbandingan kemudahan &amp; otomasi.</p>
+        </div>
+        <div class="text-xs bg-slate-100 px-3.5 py-2 rounded-xl text-slate-600">
+          Estimasi Pasar Indonesia: <strong>TAM Rp14,4 M</strong> • <strong>SAM Rp1,44 M</strong> • <strong>SOM Rp72 Jt</strong>
+        </div>
+      </div>
+
+      <div class="grid lg:grid-cols-12 gap-6 items-center">
+        <!-- Interactive Quadrant -->
+        <div class="lg:col-span-7 bg-slate-50 border border-slate-200 rounded-2xl p-5">
+          <div class="text-xs font-bold text-slate-500 mb-2 flex justify-between">
+            <span>↑ Tingkat Otomasi (1–5)</span>
+            <span class="text-brandBlue">Kuadran: Mudah &amp; Otomatis</span>
+          </div>
+          <div class="relative h-72 bg-white rounded-xl border border-slate-200 p-4">
+            <!-- Quadrant highlight -->
+            <div class="absolute top-0 right-0 w-1/2 h-1/2 bg-blue-50/70 rounded-tr-xl border-l border-b border-dashed border-blue-200"></div>
+            <div id="compDots" class="relative w-full h-full"></div>
+          </div>
+          <div class="text-xs font-bold text-slate-500 mt-2 text-right">Kemudahan Penggunaan (1–5) →</div>
+        </div>
+
+        <!-- Detail & Table -->
+        <div class="lg:col-span-5 space-y-4">
+          <div id="compDetailCard" class="bg-blue-50/70 border border-blue-200 rounded-2xl p-5">
+            <div class="flex items-center justify-between">
+              <span id="compBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-brandBlue text-white">Produk Sendiri</span>
+              <span id="compScore" class="font-heading font-extrabold text-sm text-brandBlue">Skor: (4, 4)</span>
+            </div>
+            <h3 id="compTitle" class="font-heading font-extrabold text-xl mt-2">ClassSpace</h3>
+            <p id="compDesc" class="text-xs sm:text-sm text-slate-700 mt-1.5 leading-relaxed">Kalender real-time, e-approval 1 klik BAAK, anti-bentrok &amp; rekap otomatis (hipotesis — divalidasi saat pilot).</p>
+          </div>
+
+          <div class="space-y-1.5">
+            <button onclick="selectComp(0)" class="w-full text-left px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 text-xs flex justify-between items-center">
+              <span class="font-bold text-brandBlue">ClassSpace (Produk Sendiri)</span>
+              <span class="font-semibold text-slate-600">Mudah 4 • Otomasi 4</span>
+            </button>
+            <button onclick="selectComp(1)" class="w-full text-left px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 text-xs flex justify-between items-center">
+              <span class="font-semibold">Skedda (Kompetitor Langsung)</span>
+              <span class="text-slate-600">Mudah 3 • Otomasi 4</span>
+            </button>
+            <button onclick="selectComp(2)" class="w-full text-left px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 text-xs flex justify-between items-center">
+              <span class="font-semibold">Grup WhatsApp</span>
+              <span class="text-slate-600">Mudah 4 • Otomasi 1</span>
+            </button>
+            <button onclick="selectComp(3)" class="w-full text-left px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 text-xs flex justify-between items-center">
+              <span class="font-semibold">Spreadsheet / Google Form</span>
+              <span class="text-slate-600">Mudah 3 • Otomasi 2</span>
+            </button>
+            <button onclick="selectComp(4)" class="w-full text-left px-3.5 py-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 text-xs flex justify-between items-center">
+              <span class="font-semibold">Buku &amp; Antre BAAK</span>
+              <span class="text-slate-600">Mudah 2 • Otomasi 1</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Solution Demo (User & BAAK 1-Click E-Approval) -->
+  <section id="demo" class="py-14 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-brandBlue bg-blue-100 px-3 py-1 rounded-full">Demo Solusi Interaktif</span>
+        <h2 class="font-heading font-extrabold text-2xl sm:text-3xl mt-2">Simulasi Alur Peminjaman &amp; E-Approval BAAK</h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1">Uji alur pengajuan 3 langkah untuk Mahasiswa/Komting/Ormawa, lalu beralih ke peran Admin BAAK untuk menyetujui dalam 1 klik.</p>
+      </div>
+      <div class="inline-flex bg-slate-200 p-1 rounded-xl self-start">
+        <button onclick="switchRole('user')" id="role-user" class="px-4 py-2 rounded-lg text-xs font-heading font-bold bg-brandBlue text-white shadow">Mahasiswa / Komting</button>
+        <button onclick="switchRole('admin')" id="role-admin" class="px-4 py-2 rounded-lg text-xs font-heading font-bold text-slate-700">Admin BAAK</button>
+      </div>
+    </div>
+
+    <!-- USER DEMO PANEL -->
+    <div id="panel-user" class="grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+        <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+          <h3 class="font-heading font-bold text-base">Langkah 1–3: Pilih Ruang, Cek Bentrok &amp; Ajukan</h3>
+          <span class="text-xs text-emerald-700 bg-emerald-100 font-semibold px-2.5 py-0.5 rounded-full">Anti-Bentrok Aktif</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3 text-xs">
+          <div>
+            <label class="font-bold text-slate-700">Pilih Ruangan</label>
+            <select id="demoRoom" onchange="checkClash()" class="w-full mt-1 p-2.5 rounded-xl border border-slate-300 bg-slate-50 font-medium">
+              <option value="Ruang TI-301|Gedung TI • 40 kursi">Ruang TI-301 (Gedung TI • 40 kursi)</option>
+              <option value="Lab RPL|Gedung TI • 36 kursi">Lab RPL (Gedung TI • 36 kursi)</option>
+              <option value="Aula Gedung B|Gedung B • 150 kursi">Aula Gedung B (Gedung B • 150 kursi)</option>
+              <option value="Ruang TI-204|Gedung TI • 30 kursi">Ruang TI-204 (Gedung TI • 30 kursi)</option>
+            </select>
+          </div>
+          <div>
+            <label class="font-bold text-slate-700">Slot Waktu</label>
+            <select id="demoTime" onchange="checkClash()" class="w-full mt-1 p-2.5 rounded-xl border border-slate-300 bg-slate-50 font-medium">
+              <option value="08.00 – 10.00">08.00 – 10.00</option>
+              <option value="10.00 – 12.00">10.00 – 12.00</option>
+              <option value="13.00 – 15.00">13.00 – 15.00</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="clashAlert" class="p-3 rounded-xl text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">
+          ✓ Jadwal tersedia dan tidak bentrok dengan perkuliahan reguler maupun kegiatan Ormawa.
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-3 text-xs">
+          <div>
+            <label class="font-bold text-slate-700">Pengaju / Organisasi</label>
+            <input id="demoRequester" value="Annisa Suhayla (Komting TI 3C)" class="w-full mt-1 p-2.5 rounded-xl border border-slate-300 bg-slate-50" />
+          </div>
+          <div>
+            <label class="font-bold text-slate-700">Keperluan Kegiatan</label>
+            <input id="demoPurpose" value="Kuliah Pengganti / Diskusi Proyek" class="w-full mt-1 p-2.5 rounded-xl border border-slate-300 bg-slate-50" />
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-1 text-xs">
+          <label class="inline-flex items-center gap-2 font-medium text-slate-700 cursor-pointer">
+            <input id="demoRepeat" type="checkbox" class="rounded text-brandBlue" />
+            <span>Booking Rutin Mingguan (Repeat Weekly — hasil iterasi P4)</span>
+          </label>
+          <label class="inline-flex items-center gap-2 font-medium text-slate-700 cursor-pointer">
+            <input id="demoProposal" type="checkbox" checked class="rounded text-brandBlue" />
+            <span>Lampirkan Proposal / Surat Kegiatan (PDF)</span>
+          </label>
+        </div>
+
+        <button onclick="submitBooking()" class="w-full py-3 rounded-xl bg-brandBlue text-white font-heading font-bold text-sm hover:bg-brandNavy transition shadow">
+          Kirim Pengajuan Peminjaman
+        </button>
+      </div>
+
+      <!-- Status & Share Box -->
+      <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-col justify-between">
+        <div>
+          <h3 class="font-heading font-bold text-base mb-3">Status Pengajuan Terkini</h3>
+          <div id="userSubmissions" class="space-y-3 text-xs"></div>
+        </div>
+        <div class="mt-5 pt-4 border-t border-slate-100">
+          <button onclick="shareWhatsApp()" class="w-full py-2.5 rounded-xl bg-emerald-600 text-white font-heading font-bold text-xs hover:bg-emerald-700 transition">
+            Salin Ringkasan &amp; Bagikan ke Grup WhatsApp
+          </button>
+          <p id="shareFeedback" class="text-[11px] text-emerald-700 font-medium mt-2 hidden">✓ Teks jadwal &amp; status ruang disalin ke clipboard untuk dibagikan ke grup kelas/Ormawa.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ADMIN BAAK PANEL -->
+    <div id="panel-admin" class="hidden bg-white rounded-2xl border border-slate-200 p-6 shadow-sm">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4 mb-5">
+        <div>
+          <h3 class="font-heading font-bold text-lg">Dashboard E-Approval &amp; Rekap Otomatis Admin BAAK</h3>
+          <p class="text-xs text-slate-500">Setujui pengajuan dalam 1 klik tanpa arsip kertas terpisah.</p>
+        </div>
+        <div class="flex gap-3 text-xs">
+          <div class="px-3.5 py-2 rounded-xl bg-blue-50 text-brandBlue font-bold">Total Pengajuan: <span id="statTotal">0</span></div>
+          <div class="px-3.5 py-2 rounded-xl bg-emerald-50 text-emerald-700 font-bold">Disetujui: <span id="statApproved">0</span></div>
+        </div>
+      </div>
+      <div id="adminQueue" class="space-y-3 text-xs"></div>
+    </div>
+  </section>
+
+  <!-- Architecture & Brand Kit Summary (P8) -->
+  <section id="arsitektur" class="py-12 bg-brandNavy text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-wider text-brandAmber">Arsitektur Teknologi &amp; Brand Kit (P8)</span>
+        <h2 class="font-heading font-extrabold text-2xl sm:text-3xl mt-2">Dibangun dengan Flutter &amp; Firebase</h2>
+        <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+          Satu basis kode lintas platform untuk aplikasi mobile pengguna (Mahasiswa, Komting, Ormawa) dan dashboard web Admin BAAK, didukung sinkronisasi <em>real-time</em> dan notifikasi status.
+        </p>
+      </div>
+      <div class="grid grid-cols-2 gap-3 text-xs">
+        <div class="bg-white/10 p-4 rounded-2xl border border-white/10">
+          <div class="font-heading font-bold text-brandAmber">Frontend</div>
+          <div class="mt-1 text-slate-200">Flutter Mobile &amp; Flutter Web (Rp0 open-source)</div>
+        </div>
+        <div class="bg-white/10 p-4 rounded-2xl border border-white/10">
+          <div class="font-heading font-bold text-brandAmber">Auth &amp; Cloud DB</div>
+          <div class="mt-1 text-slate-200">Firebase Auth &amp; Cloud Firestore real-time</div>
+        </div>
+        <div class="bg-white/10 p-4 rounded-2xl border border-white/10">
+          <div class="font-heading font-bold text-brandAmber">Storage &amp; Hosting</div>
+          <div class="mt-1 text-slate-200">Cloud Storage (proposal) &amp; Firebase Hosting</div>
+        </div>
+        <div class="bg-white/10 p-4 rounded-2xl border border-white/10">
+          <div class="font-heading font-bold text-brandAmber">Otomasi &amp; Notif</div>
+          <div class="mt-1 text-slate-200">Cloud Functions anti-bentrok &amp; FCM</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-slate-950 text-slate-400 py-6 text-center text-xs px-4">
+    ClassSpace SLD • Tim TI 3C (Syapran Mulyadi Tanjung, Doni Oknanda, Annisa Suhayla) • Cek Real-time, Pinjam Tanpa Antre
+  </footer>
+
+  <script>
+    const rooms = [
+      { name: 'Ruang TI-301', building: 'Gedung TI', meta: 'Gedung TI • 40 kursi • 10.00–12.00', status: 'Tersedia' },
+      { name: 'Lab RPL', building: 'Gedung TI', meta: 'Dipakai oleh BEM • 10.00–12.00', status: 'Terpakai' },
+      { name: 'Aula Gedung B', building: 'Aula', meta: 'Gedung B • 150 kursi • 13.00–16.00', status: 'Tersedia' },
+      { name: 'Ruang TI-204', building: 'Gedung TI', meta: 'Gedung TI • 30 kursi • 08.00–10.00', status: 'Tersedia' }
+    ];
+    let qFilter = 'Semua';
+
+    function setQuickFilter(f) {
+      qFilter = f;
+      document.querySelectorAll('.qfilter').forEach(b => {
+        b.className = 'qfilter px-3 py-1 rounded-full bg-slate-100 text-slate-600';
+      });
+      const active = document.getElementById('qbtn-' + f);
+      if (active) active.className = 'qfilter px-3 py-1 rounded-full bg-brandNavy text-white';
+      renderQuickRooms();
+    }
+
+    function renderQuickRooms() {
+      const term = (document.getElementById('quickSearch').value || '').toLowerCase();
+      const filtered = rooms.filter(r => {
+        const matchF = qFilter === 'Semua' || r.building === qFilter || (qFilter === 'Aula' && r.name.includes('Aula'));
+        const matchT = r.name.toLowerCase().includes(term) || r.meta.toLowerCase().includes(term);
+        return matchF && matchT;
+      });
+      document.getElementById('quickRoomList').innerHTML = filtered.map(r => `
+        <div class="p-3 rounded-2xl border border-slate-200 flex items-center justify-between gap-2 bg-slate-50/60">
+          <div>
+            <div class="font-bold text-xs text-brandNavy">${r.name}</div>
+            <div class="text-[11px] text-slate-500">${r.meta}</div>
+          </div>
+          <span class="px-2.5 py-1 rounded-full text-[10px] font-bold shrink-0 ${r.status === 'Tersedia' ? 'bg-green-100 text-green-700' : 'bg-red-100 text-red-700'}">${r.status}</span>
+        </div>
+      `).join('') || '<div class="text-xs text-slate-400 text-center py-4">Ruangan tidak ditemukan.</div>';
+    }
+
+    const competitors = [
+      { name: 'ClassSpace', badge: 'Produk Sendiri', ease: 4, auto: 4, desc: 'Kalender real-time, e-approval 1 klik BAAK, anti-bentrok & rekap otomatis (hipotesis — divalidasi saat pilot).' },
+      { name: 'Skedda', badge: 'Kompetitor Langsung', ease: 3, auto: 4, desc: 'Berbayar dalam USD & belum sesuai alur birokrasi/BAAK kampus Indonesia.' },
+      { name: 'Grup WhatsApp', badge: 'Alternatif Tidak Langsung', ease: 4, auto: 1, desc: 'Cepat dikomunikasikan, tetapi informasi tenggelam, tidak terpusat & sering tidak akurat.' },
+      { name: 'Spreadsheet / Google Form', badge: 'Alternatif Tidak Langsung', ease: 3, auto: 2, desc: 'Belum real-time; pengecekan bentrok dan persetujuan masih dilakukan manual.' },
+      { name: 'Buku & Antre BAAK', badge: 'Proses Manual Saat Ini', ease: 2, auto: 1, desc: 'Pencatatan fisik; rawan bentrok jadwal serta harus datang langsung ke bagian BAAK.' }
+    ];
+    let selectedCompIdx = 0;
+
+    function selectComp(idx) {
+      selectedCompIdx = idx;
+      const c = competitors[idx];
+      document.getElementById('compBadge').textContent = c.badge;
+      document.getElementById('compScore').textContent = `Skor: (${c.ease}, ${c.auto})`;
+      document.getElementById('compTitle').textContent = c.name;
+      document.getElementById('compDesc').textContent = c.desc;
+      renderCompDots();
+    }
+
+    function renderCompDots() {
+      const container = document.getElementById('compDots');
+      container.innerHTML = competitors.map((c, i) => {
+        const leftPct = ((c.ease - 1) / 4) * 84 + 8;
+        const bottomPct = ((c.auto - 1) / 4) * 80 + 10;
+        const isSel = i === selectedCompIdx;
+        const color = i === 0 ? 'bg-brandBlue' : i === 1 ? 'bg-purple-600' : i === 2 ? 'bg-emerald-600' : i === 3 ? 'bg-slate-600' : 'bg-amber-600';
+        return `<button onclick="selectComp(${i})" style="left:${leftPct}%; bottom:${bottomPct}%;" class=" -translate-x-1/2 translate-y-1/2 absolute flex items-center gap-1.5 px-2.5 py-1 rounded-full text-white text-[10px] font-bold shadow ${color} ${isSel ? 'ring-4 ring-brandAmber scale-105 z-10' : 'opacity-90'}">
+          <span>${c.name.split(' ')[0]}</span><span>(${c.ease},${c.auto})</span>
+        </button>`;
+      }).join('');
+    }
+
+    let bookings = [
+      { id: 1, room: 'Ruang TI-301', time: '10.00 – 12.00', requester: 'Komting TI 3C', purpose: 'Kelas Pengganti Basis Data', repeat: false, proposal: true, status: 'Menunggu ACC BAAK' }
+    ];
+
+    function checkClash() {
+      const rVal = document.getElementById('demoRoom').value.split('|')[0];
+      const tVal = document.getElementById('demoTime').value;
+      const alertBox = document.getElementById('clashAlert');
+      if (rVal === 'Lab RPL' && tVal === '10.00 – 12.00') {
+        alertBox.className = 'p-3 rounded-xl text-xs font-semibold bg-red-50 text-red-700 border border-red-200';
+        alertBox.textContent = '⚠ Terdeteksi bentrok jadwal: Lab RPL sedang terpakai kegiatan BEM pukul 10.00 – 12.00.';
+      } else {
+        alertBox.className = 'p-3 rounded-xl text-xs font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200';
+        alertBox.textContent = `✓ Jadwal aman: ${rVal} tersedia pada pukul ${tVal}.`;
+      }
+    }
+
+    function submitBooking() {
+      const rVal = document.getElementById('demoRoom').value.split('|')[0];
+      const tVal = document.getElementById('demoTime').value;
+      if (rVal === 'Lab RPL' && tVal === '10.00 – 12.00') {
+        alert('Slot jam tersebut sedang terpakai. Silakan pilih jam atau ruangan lain.');
+        return;
+      }
+      bookings.unshift({
+        id: Date.now(),
+        room: rVal,
+        time: tVal,
+        requester: document.getElementById('demoRequester').value || 'Mahasiswa',
+        purpose: document.getElementById('demoPurpose').value || 'Kegiatan Kampus',
+        repeat: document.getElementById('demoRepeat').checked,
+        proposal: document.getElementById('demoProposal').checked,
+        status: 'Menunggu ACC BAAK'
+      });
+      renderBookings();
+    }
+
+    function approveBooking(id) {
+      const item = bookings.find(b => b.id === id);
+      if (item) item.status = 'Disetujui (1-Klik BAAK)';
+      renderBookings();
+    }
+
+    function renderBookings() {
+      document.getElementById('userSubmissions').innerHTML = bookings.map(b => `
+        <div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50 space-y-1">
+          <div class="flex justify-between items-center">
+            <span class="font-bold text-brandNavy">${b.room} • ${b.time}</span>
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${b.status.includes('Disetujui') ? 'bg-green-100 text-green-700' : 'bg-amber-100 text-amber-800'}">${b.status}</span>
+          </div>
+          <div class="text-slate-600">${b.purpose} — <em>${b.requester}</em></div>
+          <div class="text-[11px] text-slate-500 flex gap-3 pt-0.5">
+            ${b.repeat ? '<span>🔁 Rutin Mingguan</span>' : ''}
+            ${b.proposal ? '<span>📎 Proposal Terlampir</span>' : ''}
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('adminQueue').innerHTML = bookings.map(b => `
+        <div class="p-4 rounded-xl border border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-50">
+          <div>
+            <div class="font-bold text-sm text-brandNavy">${b.room} <span class="text-xs font-normal text-slate-500">(${b.time})</span></div>
+            <div class="text-slate-600">${b.purpose} oleh <strong>${b.requester}</strong></div>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold ${b.status.includes('Disetujui') ? 'bg-green-100 text-green-700' : 'bg-amber-100 text-amber-800'}">${b.status}</span>
+            ${!b.status.includes('Disetujui') ? `<button onclick="approveBooking(${b.id})" class="px-3.5 py-1.5 rounded-lg bg-brandBlue text-white font-bold text-xs hover:bg-brandNavy">Setujui 1-Klik</button>` : ''}
+          </div>
+        </div>
+      `).join('');
+
+      document.getElementById('statTotal').textContent = bookings.length;
+      document.getElementById('statApproved').textContent = bookings.filter(b => b.status.includes('Disetujui')).length;
+    }
+
+    function switchRole(role) {
+      const isUser = role === 'user';
+      document.getElementById('panel-user').classList.toggle('hidden', !isUser);
+      document.getElementById('panel-admin').classList.toggle('hidden', isUser);
+      document.getElementById('role-user').className = `px-4 py-2 rounded-lg text-xs font-heading font-bold ${isUser ? 'bg-brandBlue text-white shadow' : 'text-slate-700'}`;
+      document.getElementById('role-admin').className = `px-4 py-2 rounded-lg text-xs font-heading font-bold ${!isUser ? 'bg-brandBlue text-white shadow' : 'text-slate-700'}`;
+    }
+
+    function shareWhatsApp() {
+      const top = bookings[0];
+      const text = `[ClassSpace] Ruang: ${top.room} | Waktu: ${top.time} | Keperluan: ${top.purpose} | Status: ${top.status}`;
+      navigator.clipboard?.writeText(text).catch(() => {});
+      const fb = document.getElementById('shareFeedback');
+      fb.classList.remove('hidden');
+    }
+
+    renderQuickRooms();
+    selectComp(0);
+    renderBookings();
+  </script>
+</body>
+</html>
